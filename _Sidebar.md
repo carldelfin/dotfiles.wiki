@@ -9,7 +9,7 @@
     * [Containers][containers]
 * [Neovim as an R IDE][neovimr]
 * [Syncthing setup][syncthingsetup]
-* [network setup][networksetup]
+* [Network setup][networksetup]
 
 [home]: https://github.com/carldelfin/dotfiles/wiki
 [overview]: https://github.com/carldelfin/dotfiles/wiki/Overview
