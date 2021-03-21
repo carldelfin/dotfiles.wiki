@@ -1,4 +1,4 @@
-# My menu
+# Table of Contents
 * [Home][home]
 * [Overview][overview]
     * [System essentials][essentials]
