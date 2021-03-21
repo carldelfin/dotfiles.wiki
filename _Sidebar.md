@@ -8,6 +8,7 @@
     * [Virtual machines][virtualmachines]
     * [Containers][containers]
 * [Using Neovim as an R IDE][neovimr]
+* [My Syncthing setup][syncthingsetup]
 
 [home]: https://github.com/carldelfin/dotfiles/wiki
 [overview]: https://github.com/carldelfin/dotfiles/wiki/Overview
@@ -18,3 +19,4 @@
 [virtualmachines]: https://github.com/carldelfin/dotfiles/wiki/Virtual-machines
 [containers]: https://github.com/carldelfin/dotfiles/wiki/Containers
 [neovimr]: https://github.com/carldelfin/dotfiles/wiki/Using-Neovim-as-an-R-IDE
+[syncthingsetup]: https://github.com/carldelfin/dotfiles/wiki/My-Syncthing-setup
