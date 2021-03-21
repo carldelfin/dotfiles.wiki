@@ -1,1 +1,0 @@
-My Syncthing setup.
