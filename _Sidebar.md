@@ -9,6 +9,7 @@
     * [Containers][containers]
 * [Using Neovim as an R IDE][neovimr]
 * [My Syncthing setup][syncthingsetup]
+* [My network setup][networksetup]
 
 [home]: https://github.com/carldelfin/dotfiles/wiki
 [overview]: https://github.com/carldelfin/dotfiles/wiki/Overview
@@ -20,3 +21,4 @@
 [containers]: https://github.com/carldelfin/dotfiles/wiki/Containers
 [neovimr]: https://github.com/carldelfin/dotfiles/wiki/Using-Neovim-as-an-R-IDE
 [syncthingsetup]: https://github.com/carldelfin/dotfiles/wiki/My-Syncthing-setup
+[networksetup]: https://github.com/carldelfin/dotfiles/wiki/My-network-setup
