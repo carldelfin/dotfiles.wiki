@@ -7,9 +7,9 @@
     * [Sound][sound]
     * [Virtual machines][virtualmachines]
     * [Containers][containers]
-* [Using Neovim as an R IDE][neovimr]
-* [My Syncthing setup][syncthingsetup]
-* [My network setup][networksetup]
+* [Neovim as an R IDE][neovimr]
+* [Syncthing setup][syncthingsetup]
+* [network setup][networksetup]
 
 [home]: https://github.com/carldelfin/dotfiles/wiki
 [overview]: https://github.com/carldelfin/dotfiles/wiki/Overview
@@ -19,6 +19,6 @@
 [sound]: https://github.com/carldelfin/dotfiles/wiki/Sound
 [virtualmachines]: https://github.com/carldelfin/dotfiles/wiki/Virtual-machines
 [containers]: https://github.com/carldelfin/dotfiles/wiki/Containers
-[neovimr]: https://github.com/carldelfin/dotfiles/wiki/Using-Neovim-as-an-R-IDE
-[syncthingsetup]: https://github.com/carldelfin/dotfiles/wiki/My-Syncthing-setup
-[networksetup]: https://github.com/carldelfin/dotfiles/wiki/My-network-setup
+[neovimr]: https://github.com/carldelfin/dotfiles/wiki/Neovim-as-an-R-IDE
+[syncthingsetup]: https://github.com/carldelfin/dotfiles/wiki/Syncthing-setup
+[networksetup]: https://github.com/carldelfin/dotfiles/wiki/Network-setup
