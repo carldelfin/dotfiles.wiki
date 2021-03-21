@@ -1,1 +1,0 @@
-Using Neovim as an R IDE.
