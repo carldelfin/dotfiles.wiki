@@ -7,8 +7,7 @@
     * [Sound][sound]
     * [Virtual machines][virtualmachines]
     * [Containers][containers]
-* [Details][details]
-    * [Using Neovim as an R IDE][neovimr]
+* [Using Neovim as an R IDE][neovimr]
 
 [home]: https://github.com/carldelfin/dotfiles/wiki
 [overview]: https://github.com/carldelfin/dotfiles/wiki/Overview
