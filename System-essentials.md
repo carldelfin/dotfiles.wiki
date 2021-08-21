@@ -1,7 +1,7 @@
 I like to keep my system relatively minimalistic, trying to have some control over which package gets installed and why. Although some may prefer to use [Arch Linux](https://archlinux.org/) ([btw](https://www.reddit.com/r/linuxmemes/comments/9xgfxq/why_i_use_arch_btw/)) to achieve this, I have used Debian and its derivatives for many, many years now and grown quite fond of them. Thus, I usually opt for a [Debian minimal install](https://www.debian.org/CD/netinst/). Given the obvious barebones nature of a minimal install, quite a few things are required in order to get the system up and running. The following is a list of more or less essential packages installed using `build/system_setup.sh`:
 
 * [xorg](https://www.x.org/wiki/) - Provides the fundamental visual display capabilities of the system.
-* [x11-xserver-utils](https://packages.debian.org/en/sid/x11-xserver-utils) - Various assortment of utilities for [xorg](https://www.x.org/wiki/).
+* [x11-xserver-utils](https://packages.debian.org/en/sid/x11-xserver-utils) - Various utilities for [xorg](https://www.x.org/wiki/).
 * [bspwm](https://github.com/baskerville/bspwm) - Highly configurable [tiling](https://en.wikipedia.org/wiki/Tiling_window_manager) window manager.
 * [sxhkd](https://github.com/baskerville/sxhkd) - Used to configure keyboard shortcuts.
 * [picom](https://github.com/yshui/picom) - Stand-alone compositor for X.org that enables transparency and shadows.
