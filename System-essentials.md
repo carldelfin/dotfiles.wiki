@@ -27,4 +27,5 @@ I like to keep my system relatively minimalistic, trying to have some control ov
 * [neofetch](https://github.com/dylanaraps/neofetch) - Command-line tool used to display system information.
 * [apt-listbugs](https://manpages.debian.org/testing/apt-listbugs/apt-listbugs.1.en.html) - Retrieves bug reports from the Debian Bug Tracking System in order to check whether an installation/upgrade is safe.
 * [software-properties-common](https://packages.debian.org/sid/admin/software-properties-common) - Provides some useful tools for adding and removing [PPAs](https://launchpad.net/ubuntu/+ppas).
+* [apt-transport-https](https://manpages.ubuntu.com/manpages/bionic/man1/apt-transport-https.1.html) - Allows the use of repositories accessed via [HTTPS](https://en.wikipedia.org/wiki/HTTPS).
 * [ca-certificates](https://packages.debian.org/sid/ca-certificates) - Allows [SSL-based](https://en.wikipedia.org/wiki/Secure_Sockets_Layer) applications to check for the authenticity of SSL connections.
