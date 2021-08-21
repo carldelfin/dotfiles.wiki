@@ -29,3 +29,4 @@ I like to keep my system relatively minimalistic, trying to have some control ov
 * [software-properties-common](https://packages.debian.org/sid/admin/software-properties-common) - Provides some useful tools for adding and removing [PPAs](https://launchpad.net/ubuntu/+ppas).
 * [apt-transport-https](https://manpages.ubuntu.com/manpages/bionic/man1/apt-transport-https.1.html) - Allows the use of repositories accessed via [HTTPS](https://en.wikipedia.org/wiki/HTTPS).
 * [ca-certificates](https://packages.debian.org/sid/ca-certificates) - Allows [SSL-based](https://en.wikipedia.org/wiki/Secure_Sockets_Layer) applications to check for the authenticity of SSL connections.
+* [build-essential](https://packages.debian.org/en/sid/build-essential) - Includes packages necessary for compiling software.
