@@ -1,6 +1,6 @@
 Getting WiFi up and running on a minimal Debian install
 
-Figure out wifi :
+Figure out wifi interface name:
 
 ```bash
 ip link show
