@@ -27,3 +27,10 @@ Reboot!
 
 `gpg-connect-agent reloadagent /bye`
 
+## 5. Zotero
+
+Zotero connector for Firefox
+
+https://retorque.re/zotero-better-bibtex/
+
+
