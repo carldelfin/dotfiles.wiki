@@ -35,10 +35,15 @@ https://retorque.re/zotero-better-bibtex/
 
 ## Git
 
+Username and email
+
 ```bash
 git config --global pull.rebase false
 git config --global user.email <private e-mail>
 git config --global user.name carldelfin
 ```
 
+Make sure SSH works
+
+`ssh -T git@github.com`
 
