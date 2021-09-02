@@ -1,4 +1,4 @@
-## Getting WiFi up and running on a minimal Debian install
+1. ## Getting WiFi up and running on a minimal Debian install
 
 Figure out wifi interface name:
 
@@ -17,6 +17,6 @@ iface <interface> inet dhcp
 
 Reboot!
 
-## Syncthing
+2. ## Syncthing
 
 `localhost:8384`
