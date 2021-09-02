@@ -23,3 +23,7 @@ Reboot!
 
 `localhost:8384`
 
+## 4. No password prompt?
+
+`gpg-connect-agent reloadagent /bye`
+
