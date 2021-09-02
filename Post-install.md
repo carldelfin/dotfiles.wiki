@@ -29,8 +29,16 @@ Reboot!
 
 ## 5. Zotero
 
-Zotero connector for Firefox
+Zotero connector for Firefox and Libreoffice
 
 https://retorque.re/zotero-better-bibtex/
+
+## Git
+
+```bash
+git config --global pull.rebase false
+git config --global user.email <private e-mail>
+git config --global user.name carldelfin
+```
 
 
