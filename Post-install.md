@@ -17,6 +17,9 @@ iface <interface> inet dhcp
 
 Reboot!
 
-## 1. Syncthing
+## 2. Rest of build
+
+## 3. Syncthing
 
 `localhost:8384`
+
